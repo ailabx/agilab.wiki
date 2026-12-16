@@ -1,0 +1,82 @@
+**AgiLab Wiki**
+
+- [[Home]]
+
+**在线看板**
+- [[量化策略看板]]
+- [[看板策略-v11_plus]]
+- [[看板策略-etf_rotation_v11]]
+- [[看板策略-flow_cta_rotation]]
+- [[看板策略-rrg_conditional]]
+- [[看板策略-mixed_rotation_demo]]
+- [[看板策略-aggressive]]
+- [[看板策略-balanced]]
+- [[看板策略-conservative]]
+
+**程序员的量化实战课**
+- [[程序员的量化实战课]]
+- 第一部分 · 数据准备
+  - [[课程-01_akshare_fund_data]]
+  - [[课程-02_tushare_fund_data]]
+  - [[课程-02_tushare_etf_data]]
+  - [[课程-04_tushare_fund_basic]]
+  - [[课程-03_fund_analyzer]]
+  - [[课程-10_akshare_etf_data]]
+- 第二部分 · 极简回测入门
+  - [[课程-05_rebalance]]
+  - [[课程-06_timing]]
+  - [[课程-06_timing_vbt]]
+  - [[课程-07_rotation]]
+  - [[课程-07_rotation_vbt]]
+  - [[课程-07_rotation_vbt_signals]]
+- 第三部分 · 轮动策略进阶
+  - [[课程-08_quad_rotation]]
+  - [[课程-08_quad_rotation_hold]]
+  - [[课程-08_quad_rotation_vbt]]
+  - [[课程-08_quad_rotation_vbt_signals]]
+  - [[课程-09_trend_score_rotation]]
+  - [[课程-09_trend_score_rotation_vbt]]
+  - [[课程-10_compare_three_strategies]]
+  - [[课程-11_full_etf_rotation]]
+  - [[课程-11_full_etf_rotation_v2]]
+  - [[课程-11_full_etf_rotation_v3]]
+  - [[课程-12_topn_rotation]]
+  - [[课程-13_robustness_test]]
+  - [[课程-14_robustness_summary]]
+- 第四部分 · 风险管理与最终策略
+  - [[课程-15_position_risk_management]]
+  - [[课程-16_position_analysis]]
+  - [[课程-17_no_trailing_stop]]
+  - [[课程-18_stop_confirmation]]
+  - [[课程-19_confirmation_grid]]
+  - [[课程-20_market_filter]]
+  - [[课程-21_market_filter_grid]]
+  - [[课程-22_final_strategy]]
+- 第五部分 · 配置化策略
+  - [[课程-23_config_strategy]]
+  - [[课程-24_config_strategy_step1]]
+  - [[课程-25_config_strategy_step2]]
+  - [[课程-26_config_strategy_no_sell5]]
+  - [[课程-27_config_strategy_pure_rebalance]]
+  - [[课程-28_config_strategy_grid]]
+- 第六部分 · 引擎对照与大池扩展
+  - [[课程-29_clone_alphalab_engine]]
+  - [[课程-30_self_engine_same_data]]
+  - [[课程-31_industry_etf_pool]]
+  - [[课程-32_core_satellite_gate]]
+  - [[课程-33_short_momentum_overlay]]
+- 公共模块
+  - [[课程-engine]]
+  - [[课程-engine_from_json]]
+  - [[课程-utils]]
+
+**平台模块**
+- [[平台架构]]
+- [[平台-数据层]]
+- [[平台-因子研究]]
+- [[平台-回测引擎]]
+- [[平台-策略工坊]]
+- [[平台-因子挖掘]]
+- [[平台-多智能体]]
+- [[平台-Web与桌面端]]
+- [[配置说明]]
